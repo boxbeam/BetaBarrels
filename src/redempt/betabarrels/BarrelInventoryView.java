@@ -11,7 +11,7 @@ import org.bukkit.inventory.MenuType;
 
 /**
  * A minimal, non-interactive view used only to fire a fake {@link org.bukkit.event.inventory.InventoryOpenEvent}
- * so protection plugins can veto barrel interactions. Since Paper 1.21 {@link InventoryView} is an interface.
+ * so protection plugins can veto barrel interactions.
  */
 public class BarrelInventoryView implements InventoryView {
 	
